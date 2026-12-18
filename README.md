@@ -6,7 +6,7 @@ is inbound phone calls (+1 (855) 253-3640), with online enquiries as the
 second route.
 
 Built with Next.js (App Router), TypeScript, React and Tailwind CSS v4.
-Hosted on Vercel.
+Hosted on Netlify (free plan; commercial use allowed). Also runs on Vercel Pro or any Node.js host.
 
 ## Pages
 
@@ -40,7 +40,7 @@ Plus `/sitemap.xml`, `/robots.txt`, an Open Graph image and a 404 page.
   Ads are configured inside GTM — see `docs/CONVERSION-TRACKING.md`.
 - Per-page titles, descriptions, canonical URLs and Open Graph data;
   `TravelAgency` structured data limited to confirmed business details;
-  previews are set to `noindex` via robots.
+  preview deploys are blocked in robots.txt.
 
 ## Local development
 

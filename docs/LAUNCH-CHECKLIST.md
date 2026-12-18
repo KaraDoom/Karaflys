@@ -4,16 +4,16 @@
 
 - [ ] **Email delivery**: create a Resend account, verify `karaflys.com` as a
       sending domain (add the SPF/DKIM DNS records Resend gives you), create
-      an API key, and set `RESEND_API_KEY` and `ENQUIRY_FROM_EMAIL` in Vercel.
+      an API key, and set `RESEND_API_KEY` and `ENQUIRY_FROM_EMAIL` in Netlify.
       Redeploy, submit a test enquiry, and confirm it arrives at
       bookings@karaflys.com.
 - [ ] **Lead storage (recommended)**: create a Supabase project, run
       `docs/supabase.sql`, and set `SUPABASE_URL` and
-      `SUPABASE_SERVICE_ROLE_KEY` in Vercel. This keeps a record even if an
+      `SUPABASE_SERVICE_ROLE_KEY` in Netlify. This keeps a record even if an
       email is missed, and stores click IDs for offline conversion uploads.
 - [ ] **Photography**: add licensed photos to `public/images` and set them in
       `src/lib/images.ts`.
-- [ ] **Custom domain**: connect `karaflys.com` in Vercel after reviewing
+- [ ] **Custom domain**: connect `karaflys.com` in Netlify after reviewing
       existing DNS records (keep MX/email records intact).
 - [ ] **Analytics**: create the GTM container, set `NEXT_PUBLIC_GTM_ID`,
       configure GA4 and Google Ads tags as in `docs/CONVERSION-TRACKING.md`,
