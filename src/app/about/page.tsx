@@ -31,7 +31,7 @@ export default function AboutPage() {
       />
 
       <section className="container-page grid items-center gap-14 py-20 lg:grid-cols-2 lg:py-28">
-        <Photo image={images.destMediterranean} tone="gold" className="relative aspect-[4/5] rounded-3xl" sizes="(min-width: 1024px) 50vw, 100vw" />
+        <Photo image={images.destMediterranean} className="relative aspect-[4/5] rounded-3xl" sizes="(min-width: 1024px) 50vw, 100vw" />
         <div>
           <p className="eyebrow">Who we are</p>
           <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">Travel planning, the personal way</h2>

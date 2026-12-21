@@ -1,12 +1,29 @@
-# Destination photography
+# Site photography
 
-Add licensed photos here, then point the matching slot in `src/lib/images.ts`
-at the file (for example `src: "/images/hero-coast.jpg"`).
+Current photos come from Unsplash. Its licence allows free commercial use
+without attribution: https://unsplash.com/license. They load through
+`next/image`, so visitors get resized versions from your own domain.
 
-Only use images you have the right to use commercially: your own photos,
-images bought from a stock library, or images under a licence that allows
-commercial website use (for example the Unsplash or Pexels licences). Keep
-a record of where each image came from.
+| Slot | Photo | Source |
+|---|---|---|
+| `homeHero` | Gentle waves on a sandy beach at sunrise | https://images.unsplash.com/photo-1507525428034-b723cf961d3e |
+| `cruisesHero` | View along the side of a cruise ship sailing on open blue water | https://images.unsplash.com/photo-1688269910608-e3c65eb4ac3a |
+| `flightsHero` | View over an aircraft wing above the clouds at sunset | https://images.unsplash.com/photo-1436491865332-7a61a109cc05 |
+| `packagesHero` | Overwater villas above a clear turquoise lagoon | https://images.unsplash.com/photo-1514282401047-d79a71a590e8 |
+| `aboutHero` | Cobbled street of half-timbered houses in a historic European town at dusk | https://images.unsplash.com/photo-1467269204594-9661b134dd2b |
+| `contactHero` | Whitewashed steps leading down toward a deep blue sea | https://images.unsplash.com/photo-1533105079780-92b9be482077 |
+| `destCaribbean` | Swimmers in clear turquoise water off a Caribbean resort beach | https://images.unsplash.com/photo-1761254462089-2a5bf6730f04 |
+| `destMediterranean` | Whitewashed hillside village above the Mediterranean at dusk | https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff |
+| `destAlaska` | Sightseeing boat in front of a blue glacier below snowy mountains | https://images.unsplash.com/photo-1605978208410-c3deb0fab40d |
+| `destEurope` | Eiffel Tower beside the River Seine in Paris at dusk | https://images.unsplash.com/photo-1502602898657-3e91760cbb34 |
+| `destAsia` | Pagoda above a traditional street in Kyoto, Japan, at dusk | https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e |
+| `destMexico` | Aerial view of a long white-sand beach lined with resorts in Mexico | https://images.unsplash.com/photo-1510097467424-192d713fd8b2 |
 
-Do not use cruise line, airline or hotel brand imagery unless you have
-written permission from that company.
+## Using your own photo
+
+Add it here, then set `src: "/images/your-photo.jpg"` for its slot in
+`src/lib/images.ts`. Use at least 2400px wide for hero images and 1600px for
+others. Only use photos you have the right to use commercially.
+
+Do not use photos showing a cruise line, airline or hotel name or logo unless
+you have written permission from that company.

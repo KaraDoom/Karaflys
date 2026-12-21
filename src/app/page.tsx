@@ -18,31 +18,28 @@ const serviceCards = [
     title: "Cruises",
     body: "Ocean and river voyages matched to the way you like to travel, from the ship and itinerary to the cabin.",
     image: images.cruisesHero,
-    tone: "teal" as const,
   },
   {
     href: "/international-flights",
     title: "International Flights",
     body: "Help finding sensible routes, connections and fares for trips abroad, including multi-city journeys.",
     image: images.flightsHero,
-    tone: "deep" as const,
   },
   {
     href: "/vacation-packages",
     title: "Vacation Packages",
     body: "Flights, stays and the pieces in between, put together into one trip around your dates and budget.",
     image: images.packagesHero,
-    tone: "gold" as const,
   },
 ];
 
 const destinations = [
-  { image: images.destCaribbean, note: "Island-hopping cruises and beach escapes" },
-  { image: images.destMediterranean, note: "Coastal voyages, historic ports and islands" },
-  { image: images.destAlaska, note: "Glaciers, wildlife and scenic cruising" },
-  { image: images.destEurope, note: "City breaks, rail journeys and river cruises" },
-  { image: images.destAsia, note: "Long-haul trips with well-planned connections" },
-  { image: images.destMexico, note: "Easy-to-reach beaches and resort stays" },
+  { image: images.destCaribbean, href: "/cruises", note: "Island-hopping cruises and beach escapes" },
+  { image: images.destMediterranean, href: "/cruises", note: "Coastal voyages, historic ports and islands" },
+  { image: images.destAlaska, href: "/cruises", note: "Glaciers, wildlife and scenic cruising" },
+  { image: images.destEurope, href: "/vacation-packages", note: "City breaks, rail journeys and river cruises" },
+  { image: images.destAsia, href: "/international-flights", note: "Long-haul trips with well-planned connections" },
+  { image: images.destMexico, href: "/vacation-packages", note: "Easy-to-reach beaches and resort stays" },
 ];
 
 const reasons = [
@@ -105,7 +102,6 @@ export default function HomePage() {
               <Link href={s.href} className="group block">
                 <Photo
                   image={s.image}
-                  tone={s.tone}
                   className="relative aspect-[4/5] rounded-2xl transition-transform duration-500 group-hover:-translate-y-1"
                   sizes="(min-width: 768px) 33vw, 100vw"
                 />
@@ -128,18 +124,19 @@ export default function HomePage() {
             lead="A few of the places travelers ask us about. If your destination isn't here, ask anyway."
           />
           <ul className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {destinations.map((d, i) => (
-              <li key={d.image.label} className="group relative overflow-hidden rounded-2xl">
-                <Photo
-                  image={d.image}
-                  tone={i % 3 === 0 ? "teal" : i % 3 === 1 ? "gold" : "deep"}
-                  className="relative aspect-[4/3]"
-                  sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                />
-                <div className="absolute inset-x-0 bottom-0 bg-linear-to-t from-teal-950/90 to-transparent p-6 pt-16">
-                  <h3 className="text-3xl text-cream-50">{d.image.label}</h3>
-                  <p className="mt-1 text-sm text-cream-100/85">{d.note}</p>
-                </div>
+            {destinations.map((d) => (
+              <li key={d.image.label}>
+                <Link href={d.href} className="group relative block overflow-hidden rounded-2xl">
+                  <Photo
+                    image={d.image}
+                    className="relative aspect-[4/3] transition-transform duration-500 group-hover:scale-105"
+                    sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                  />
+                  <div className="absolute inset-x-0 bottom-0 bg-linear-to-t from-teal-950/90 to-transparent p-6 pt-16">
+                    <h3 className="text-3xl text-cream-50">{d.image.label}</h3>
+                    <p className="mt-1 text-sm text-cream-100/85">{d.note}</p>
+                  </div>
+                </Link>
               </li>
             ))}
           </ul>

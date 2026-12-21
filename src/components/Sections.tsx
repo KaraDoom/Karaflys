@@ -22,11 +22,11 @@ export function PageHero({
 }) {
   return (
     <section className="relative isolate overflow-hidden bg-teal-950 text-cream-50">
-      <Photo image={image} priority className="absolute inset-0 -z-10" tone="deep" />
-      <div className="absolute inset-0 -z-10 bg-linear-to-r from-teal-950/90 via-teal-950/65 to-teal-950/20" aria-hidden="true" />
-      <div className="container-page py-24 sm:py-32 lg:py-40">
+      <Photo image={image} priority className="absolute inset-0 -z-10" />
+      <div className="absolute inset-0 -z-10 bg-linear-to-r from-teal-950/90 via-teal-950/75 to-teal-950/65 sm:via-teal-950/65 sm:to-teal-950/20" aria-hidden="true" />
+      <div className="container-page py-16 sm:py-28 lg:py-36">
         <p className="text-xs font-semibold uppercase tracking-[0.22em] text-gold-300">{eyebrow}</p>
-        <h1 className="mt-5 max-w-3xl text-5xl leading-[1.05] text-cream-50 sm:text-6xl lg:text-7xl">{title}</h1>
+        <h1 className="mt-5 max-w-3xl text-4xl leading-[1.08] text-cream-50 sm:text-6xl lg:text-7xl">{title}</h1>
         <p className="mt-6 max-w-xl text-lg leading-relaxed text-cream-100/85">{lead}</p>
         <div className="mt-10 flex flex-col gap-3 sm:flex-row">
           <CallLink location={callLocation} className="btn-gold px-7 py-4 text-base">

@@ -5,6 +5,7 @@ import { AttributionCapture } from "@/components/AttributionCapture";
 import { ConsentBanner } from "@/components/Consent";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { HideOnLanding } from "@/components/HideOnLanding";
 import { StickyCallBar } from "@/components/StickyCallBar";
 import { site } from "@/lib/site";
 import "./globals.css";
@@ -83,10 +84,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           Skip to content
         </a>
         <AttributionCapture />
-        <Header />
+        <HideOnLanding>
+          <Header />
+        </HideOnLanding>
         <main id="main">{children}</main>
-        <Footer />
-        <StickyCallBar />
+        <HideOnLanding>
+          <Footer />
+          <StickyCallBar />
+        </HideOnLanding>
         <ConsentBanner />
       </body>
     </html>
