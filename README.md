@@ -16,9 +16,10 @@ Hosted on Netlify (free plan; commercial use allowed). Also runs on Vercel Pro o
 | `/cruises` | Cruises |
 | `/international-flights` | International Flights |
 | `/vacation-packages` | Vacation Packages |
+| `/flight-changes` | Changes, cancellations, name corrections. Text in `src/lib/booking-help.ts` |
 | `/about` | About Karaflys |
 | `/contact` | Contact |
-| `/lp/cruises`, `/lp/international-flights`, `/lp/vacation-packages` | Call-focused Google Ads landing pages (not indexed, not in the sitemap). Edit in `src/lib/landing.ts`. |
+| `/lp/cruises`, `/lp/international-flights`, `/lp/vacation-packages`, `/lp/flight-changes`, `/lp/cancellations`, `/lp/name-corrections`, `/lp/same-day-flights` | Call-focused Google Ads landing pages (not indexed, not in the sitemap). Edit in `src/lib/landing.ts`. |
 | `/privacy-policy` | Privacy Policy |
 | `/terms-and-conditions` | Terms and Conditions |
 

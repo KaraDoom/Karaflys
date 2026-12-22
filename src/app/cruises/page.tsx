@@ -63,7 +63,7 @@ export default function CruisesPage() {
         }}
         faqs={faqs}
         form={{
-          heading: "Cruise enquiry",
+          heading: "Cruise request",
           intro: "Tell us where and when you'd like to sail, and we'll come back to you with options.",
         }}
       />

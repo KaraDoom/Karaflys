@@ -12,7 +12,7 @@ export function StickyCallBar() {
           <span>Call {site.phoneDisplay}</span>
         </CallLink>
         <Link href="/contact#enquiry" className="btn-outline shrink-0 px-5 py-3.5">
-          Enquire
+          Get a quote
         </Link>
       </div>
     </div>

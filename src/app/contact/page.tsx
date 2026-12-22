@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "Contact Karaflys",
-  description: `Contact Karaflys to plan a cruise, international flight or vacation package. Call ${site.phoneDisplay} or send an enquiry online.`,
+  description: `Contact Karaflys to plan a cruise, international flight or vacation package. Call ${site.phoneDisplay} or send a request online.`,
   path: "/contact",
 });
 
@@ -33,7 +33,7 @@ export default function ContactPage() {
           </>
         }
       >
-        <EnquiryForm formId="contact" heading="Send an enquiry" intro="All fields marked * are required." />
+        <EnquiryForm formId="contact" heading="Send a request" intro="All fields marked * are required." />
       </EnquirySection>
     </>
   );

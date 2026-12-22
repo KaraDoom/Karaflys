@@ -12,6 +12,10 @@ without attribution: https://unsplash.com/license. They load through
 | `packagesHero` | Overwater villas above a clear turquoise lagoon | https://images.unsplash.com/photo-1514282401047-d79a71a590e8 |
 | `aboutHero` | Cobbled street of half-timbered houses in a historic European town at dusk | https://images.unsplash.com/photo-1467269204594-9661b134dd2b |
 | `contactHero` | Whitewashed steps leading down toward a deep blue sea | https://images.unsplash.com/photo-1533105079780-92b9be482077 |
+| `changesHero` | Sunset over an aircraft wing seen through the cabin window | https://images.unsplash.com/photo-1488085061387-422e29b40080 |
+| `sameDayHero` | Traveler with a suitcase in an airport lounge watching a plane take off | https://images.unsplash.com/photo-1530521954074-e64f6810b32d |
+| `cancelHero` | Aircraft wing above pink clouds at dawn | https://images.unsplash.com/photo-1517479149777-5f3b1511d5ad |
+| `nameHero` | White passenger jet on the taxiway in front of an airport terminal | https://images.unsplash.com/photo-1569154941061-e231b4725ef1 |
 | `destCaribbean` | Swimmers in clear turquoise water off a Caribbean resort beach | https://images.unsplash.com/photo-1761254462089-2a5bf6730f04 |
 | `destMediterranean` | Whitewashed hillside village above the Mediterranean at dusk | https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff |
 | `destAlaska` | Sightseeing boat in front of a blue glacier below snowy mountains | https://images.unsplash.com/photo-1605978208410-c3deb0fab40d |

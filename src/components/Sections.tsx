@@ -34,7 +34,7 @@ export function PageHero({
             <span>Call {site.phoneDisplay}</span>
           </CallLink>
           <Link href={enquireHref} className="btn-outline-light px-7 py-4 text-base">
-            Send an enquiry
+            Request a quote
           </Link>
         </div>
       </div>

@@ -1,7 +1,9 @@
 import Link from "next/link";
+import { CallLink, PhoneIcon } from "@/components/CallLink";
 import { EnquiryForm } from "@/components/EnquiryForm";
 import { Photo } from "@/components/Photo";
 import { CallBand, EnquirySection, FeatureList, PageHero, SectionHeading, Steps } from "@/components/Sections";
+import { bookingHelp } from "@/lib/booking-help";
 import { images } from "@/lib/images";
 import { pageMetadata } from "@/lib/seo";
 
@@ -62,7 +64,7 @@ const reasons = [
 ];
 
 const steps = [
-  { title: "Tell us your plans", body: "Call or send an enquiry with your destination, dates, who's traveling and anything that matters to you." },
+  { title: "Tell us your plans", body: "Call or send a request with your destination, dates, who's traveling and anything that matters to you." },
   { title: "Review your options", body: "We research suitable choices and walk you through them, including what each one includes." },
   { title: "Book with confidence", body: "Once you've chosen, we handle the booking and confirm the details with you in writing." },
   { title: "Travel well", body: "Keep our number handy. If something changes before you go, we're a call away." },
@@ -114,6 +116,36 @@ export default function HomePage() {
             </li>
           ))}
         </ul>
+      </section>
+
+      <section className="bg-teal-900 py-20 text-cream-50 lg:py-28" aria-labelledby="changes-heading">
+        <div className="container-page">
+          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-gold-300">Already booked?</p>
+          <h2 id="changes-heading" className="mt-4 max-w-2xl text-4xl leading-tight text-cream-50 sm:text-5xl">
+            Plans changed? <em className="font-medium text-gold-300">So can your flight.</em>
+          </h2>
+          <ul className="mt-12 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+            {bookingHelp.map((h) => (
+              <li key={h.title} className="border-t border-gold-500/60 pt-5">
+                <h3 className="text-2xl text-cream-50">{h.title}</h3>
+                <p className="mt-2 leading-relaxed text-cream-100/85">{h.body}</p>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-12 flex flex-col gap-3 sm:flex-row">
+            <CallLink location="home_changes" className="btn-gold px-7 py-4 text-base">
+              <PhoneIcon className="h-5 w-5" />
+              <span>Call an agent</span>
+            </CallLink>
+            <Link href="/flight-changes" className="btn-outline-light px-7 py-4 text-base">
+              See how changes work
+            </Link>
+          </div>
+          <p className="mt-6 max-w-2xl text-sm leading-relaxed text-cream-100/80">
+            We&apos;re an independent travel agency, not an airline. Airline fees and fare differences may apply, and we
+            tell you the full cost before you agree.
+          </p>
+        </div>
       </section>
 
       <section className="bg-cream-100 py-20 lg:py-28" aria-labelledby="destinations-heading">

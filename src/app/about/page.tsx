@@ -37,7 +37,8 @@ export default function AboutPage() {
           <h2 className="mt-4 text-4xl leading-tight sm:text-5xl">Travel planning, the personal way</h2>
           <p className="mt-5 text-lg leading-relaxed text-muted">
             Karaflys focuses on three things: cruises, international flights and international vacation packages. Keeping
-            our focus narrow means we can give each enquiry proper attention.
+            our focus narrow means we can give each request proper attention. We also help travelers change, cancel or correct
+            flights they&apos;ve already booked.
           </p>
           <p className="mt-5 text-lg leading-relaxed text-muted">
             Online booking works well for simple trips. For a cruise, a long-haul journey or a vacation with several
