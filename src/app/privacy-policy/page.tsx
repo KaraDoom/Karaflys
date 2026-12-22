@@ -19,7 +19,7 @@ export default function PrivacyPage() {
       <h2>Information we collect</h2>
       <ul>
         <li>
-          <strong>Enquiry details you provide:</strong> your name, phone number, email address, the service you&apos;re
+          <strong>Request details you provide:</strong> your name, phone number, email address, the service you&apos;re
           interested in, destination, travel dates, number of travelers and any notes you add.
         </li>
         <li>
@@ -38,8 +38,8 @@ export default function PrivacyPage() {
 
       <h2>How we use your information</h2>
       <ul>
-        <li>To respond to your enquiry and help plan and book your travel.</li>
-        <li>To understand which pages and advertising campaigns bring us enquiries, so we can improve them.</li>
+        <li>To respond to your request and help plan and book your travel.</li>
+        <li>To understand which pages and advertising campaigns bring us requests, so we can improve them.</li>
         <li>To protect the website against spam and abuse.</li>
         <li>To meet legal, accounting and regulatory obligations.</li>
       </ul>
@@ -52,7 +52,7 @@ export default function PrivacyPage() {
           booking.
         </li>
         <li>
-          Service providers that help us run the website and handle enquiries, such as website hosting, email
+          Service providers that help us run the website and handle requests, such as website hosting, email
           delivery, database and analytics providers, under their own privacy and security commitments.
         </li>
         <li>Authorities, where required by law.</li>
@@ -67,7 +67,7 @@ export default function PrivacyPage() {
 
       <h2>How long we keep information</h2>
       <p>
-        We keep enquiry information for as long as needed to respond to you and manage any resulting booking, and as
+        We keep request information for as long as needed to respond to you and manage any resulting booking, and as
         required for legal and accounting purposes, then delete or anonymize it.
       </p>
 

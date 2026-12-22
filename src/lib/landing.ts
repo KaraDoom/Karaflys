@@ -3,6 +3,7 @@
 // and photos. Match the headline to the ad's headline. Only make claims the
 // business has confirmed: no prices, discounts or opening hours unless real.
 
+import { changeFaqs } from "./booking-help";
 import { images, type ImageSlot } from "./images";
 
 export type Landing = {
@@ -16,10 +17,23 @@ export type Landing = {
   helpTitle: string;
   help: { title: string; body: string }[];
   ready: string[];
-  galleryTitle: string;
-  gallery: ImageSlot[];
+  galleryTitle?: string;
+  gallery?: ImageSlot[];
+  /** Plain-language facts shown in place of a gallery. */
+  notice?: { title: string; points: string[] };
   faqs: { q: string; a: string }[];
   closing: string;
+};
+
+const pick = (...n: number[]) => n.map((i) => changeFaqs[i]);
+
+const changeNotice = {
+  title: "Before you call",
+  points: [
+    "We're an independent travel agency, not an airline.",
+    "You can also ask your airline or the site you booked with. Some changes there are free.",
+    "If we charge a service fee, we'll tell you the amount before you agree.",
+  ],
 };
 
 export const landings: Landing[] = [
@@ -66,7 +80,7 @@ export const landings: Landing[] = [
     gallery: [images.destEurope, images.destAsia, images.destMexico],
     faqs: [
       { q: "Are you an airline?", a: "No. Karaflys is an independent travel agency. We're not affiliated with, or acting on behalf of, any airline." },
-      { q: "Can you change a ticket I bought somewhere else?", a: "For tickets booked elsewhere, contact the airline or the agency that sold you the ticket. We can help with new bookings." },
+      { q: "Can you change a ticket I bought somewhere else?", a: "Often, but not always. It depends on the airline and how the ticket was issued. We'll tell you if only the airline or original seller can change it." },
       { q: "Do you handle visas?", a: "We can point you to official sources. You're responsible for checking passport, visa and health requirements for every country on your route." },
     ],
     closing: "Ready to talk about your flights?",
@@ -94,6 +108,96 @@ export const landings: Landing[] = [
       { q: "Do you plan honeymoons?", a: "Yes. Tell us what you're celebrating and we'll take it into account." },
     ],
     closing: "Ready to plan your vacation?",
+  },
+  {
+    slug: "flight-changes",
+    metaTitle: "Change a Flight by Phone",
+    metaDescription: "Call Karaflys, an independent travel agency, for help changing a flight's date, time or route.",
+    eyebrow: "Flight changes by phone",
+    title: "Plans changed? So can your flight.",
+    lead: "Tell an agent your new dates. We'll check what your ticket allows and give you the full cost before you decide.",
+    hero: images.changesHero,
+    helpTitle: "What we can sort out on the call",
+    help: [
+      { title: "New date or time", body: "See which flights you can move to and any fare difference." },
+      { title: "New route", body: "Change your destination, departure city or connection." },
+      { title: "Seats and bags", body: "Choose seats or add bags on a flight that's already booked." },
+    ],
+    ready: ["Your confirmation number", "The name on the ticket", "The new dates or flights you want"],
+    notice: changeNotice,
+    faqs: pick(0, 1, 2),
+    closing: "Ready to change your flight?",
+  },
+  {
+    slug: "cancellations",
+    metaTitle: "Cancel a Flight by Phone",
+    metaDescription: "Call Karaflys, an independent travel agency, to find out what canceling your flight means for refunds and credits.",
+    eyebrow: "Flight cancellations by phone",
+    title: "Can't make the trip? Check before you cancel.",
+    lead: "An agent will go through whether your ticket gets a refund, a credit or neither, so you can decide with the facts.",
+    hero: images.cancelHero,
+    helpTitle: "What we can sort out on the call",
+    help: [
+      { title: "Refund or credit", body: "What your fare rules say you'd get back, and how." },
+      { title: "Cancel or change", body: "Compare canceling with moving the trip to another date." },
+      { title: "Canceled by the airline", body: "Look at a refund or another flight to get you there." },
+    ],
+    ready: ["Your confirmation number", "The name on the ticket", "When and where you booked"],
+    notice: {
+      title: "Good to know before you cancel",
+      points: [
+        "Booked directly with an airline in the last 24 hours, at least a week before departure? You may be able to cancel with the airline for a full refund.",
+        "If the airline canceled your flight and you don't travel, you're generally owed a refund. You can request it from the airline at no charge.",
+        "We're an independent travel agency. If we charge a service fee, we'll tell you the amount before you agree.",
+      ],
+    },
+    faqs: pick(0, 2, 1),
+    closing: "Want to check before you cancel?",
+  },
+  {
+    slug: "name-corrections",
+    metaTitle: "Correct a Name on a Flight Ticket",
+    metaDescription: "Call Karaflys, an independent travel agency, for help correcting a name on an airline ticket.",
+    eyebrow: "Ticket name corrections by phone",
+    title: "Wrong name on your ticket? Let's fix it early.",
+    lead: "A typo or an old last name can cause trouble at the airport. An agent will check what your airline allows.",
+    hero: images.nameHero,
+    helpTitle: "What we can sort out on the call",
+    help: [
+      { title: "Typos", body: "Misspelled, swapped or missing letters." },
+      { title: "Missing names", body: "A middle name, second last name or suffix." },
+      { title: "Legal name changes", body: "A new name after marriage, divorce or a court order." },
+    ],
+    ready: ["Your confirmation number", "The name as printed on the ticket", "The name as shown on your ID"],
+    notice: changeNotice,
+    faqs: pick(5, 0, 2),
+    closing: "Ready to fix the name on your ticket?",
+  },
+  {
+    slug: "same-day-flights",
+    metaTitle: "Same-Day Flight Changes by Phone",
+    metaDescription: "Call Karaflys, an independent travel agency, about switching to an earlier or later flight today.",
+    eyebrow: "Same-day flight changes",
+    title: "Need a different flight today?",
+    lead: "Earlier, later or a new route. Tell an agent where you need to be and we'll check what's still available.",
+    hero: images.sameDayHero,
+    helpTitle: "What we can sort out on the call",
+    help: [
+      { title: "Earlier or later", body: "See which of today's flights your ticket can switch to." },
+      { title: "Missed or canceled", body: "Look for another way there after a disruption." },
+      { title: "Last-minute tickets", body: "Compare new flights when switching isn't possible." },
+    ],
+    ready: ["Your confirmation number", "Where you are now", "When you need to arrive"],
+    notice: {
+      title: "Already at the airport?",
+      points: [
+        "Try the airline's app or desk too. They can often switch you the fastest, and sometimes for free.",
+        "Same-day seats are limited and not every ticket can be switched.",
+        "We're an independent travel agency. If we charge a service fee, we'll tell you the amount before you agree.",
+      ],
+    },
+    faqs: pick(0, 1, 2),
+    closing: "Need to fly today?",
   },
 ];
 

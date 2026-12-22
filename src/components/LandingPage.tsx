@@ -68,19 +68,34 @@ export function LandingPage({ landing: l }: { landing: Landing }) {
         </div>
       </section>
 
-      <section className="bg-cream-100 py-14 lg:py-20">
-        <div className="container-page">
-          <h2 className="text-4xl leading-tight">{l.galleryTitle}</h2>
-          <ul className="mt-8 grid gap-5 sm:grid-cols-3">
-            {l.gallery.map((g) => (
-              <li key={g.label}>
-                <Photo image={g} className="relative aspect-[4/3] rounded-2xl" sizes="(min-width: 640px) 33vw, 100vw" />
-                <h3 className="mt-3 text-2xl">{g.label}</h3>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
+      {l.notice && (
+        <section className="bg-cream-100 py-14 lg:py-20">
+          <div className="container-page max-w-4xl">
+            <h2 className="text-4xl leading-tight">{l.notice.title}</h2>
+            <ul className="mt-6 list-disc space-y-3 pl-5 text-lg leading-relaxed text-ink">
+              {l.notice.points.map((p) => (
+                <li key={p}>{p}</li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
+      {l.gallery && (
+        <section className="bg-cream-100 py-14 lg:py-20">
+          <div className="container-page">
+            <h2 className="text-4xl leading-tight">{l.galleryTitle}</h2>
+            <ul className="mt-8 grid gap-5 sm:grid-cols-3">
+              {l.gallery.map((g) => (
+                <li key={g.label}>
+                  <Photo image={g} className="relative aspect-[4/3] rounded-2xl" sizes="(min-width: 640px) 33vw, 100vw" />
+                  <h3 className="mt-3 text-2xl">{g.label}</h3>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       <section className="container-page py-14 lg:py-20">
         <h2 className="mb-6 text-4xl leading-tight">Common questions</h2>

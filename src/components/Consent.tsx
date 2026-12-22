@@ -56,6 +56,7 @@ export function ConsentBanner() {
 
   return (
     <div
+      id="cookie-banner"
       role="dialog"
       aria-live="polite"
       aria-label="Cookie preferences"

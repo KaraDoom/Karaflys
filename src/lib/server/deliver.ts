@@ -54,8 +54,8 @@ async function sendEmail(e: Enquiry): Promise<boolean> {
       from,
       to: [to],
       reply_to: e.email,
-      subject: `New enquiry: ${serviceLabel(e.service)} — ${e.destination} (${e.fullName})`,
-      html: `<div style="font-family:Arial,sans-serif"><h2 style="color:#0f3d37">New website enquiry</h2><table style="border-collapse:collapse;font-size:14px">${table}</table><p style="color:#5b6b66;font-size:12px">Reply to this email to respond to the customer directly.</p></div>`,
+      subject: `New request: ${serviceLabel(e.service)} — ${e.destination} (${e.fullName})`,
+      html: `<div style="font-family:Arial,sans-serif"><h2 style="color:#0f3d37">New website request</h2><table style="border-collapse:collapse;font-size:14px">${table}</table><p style="color:#5b6b66;font-size:12px">Reply to this email to respond to the customer directly.</p></div>`,
       text: rows(e)
         .map(([k, v]) => `${k}: ${v}`)
         .join("\n"),

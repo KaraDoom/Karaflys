@@ -19,6 +19,10 @@ const faqs = [
     a: "Yes. Trips that fly into one city and home from another, or that include several stops, are a good reason to talk to us.",
   },
   {
+    q: "Can you change or cancel a flight I've already booked?",
+    a: "Often, yes. See our Flight Changes page, or call us with your confirmation number. We'll tell you the full cost before you agree to anything.",
+  },
+  {
     q: "What details do I need to share?",
     a: "Your departure city, destination, rough dates, number of travelers and any cabin or timing preferences. Please don't send passport or payment details through the website form.",
   },
@@ -63,7 +67,7 @@ export default function FlightsPage() {
         }}
         faqs={faqs}
         form={{
-          heading: "Flight enquiry",
+          heading: "Flight request",
           intro: "Tell us your route and dates, and we'll get back to you with options.",
         }}
       />

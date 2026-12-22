@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Inter } from "next/font/google";
 import { AnalyticsHead, AnalyticsNoScript } from "@/components/Analytics";
 import { AttributionCapture } from "@/components/AttributionCapture";
+import { CallPopup } from "@/components/CallPopup";
 import { ConsentBanner } from "@/components/Consent";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
@@ -97,6 +98,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <HideOnLanding>
           <Footer />
           <StickyCallBar />
+          <CallPopup />
         </HideOnLanding>
         <ConsentBanner />
       </body>

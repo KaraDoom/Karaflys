@@ -30,7 +30,7 @@ const initial = {
 
 type Values = typeof initial;
 
-export function EnquiryForm({ defaultService, heading = "Start your enquiry", intro, formId }: Props) {
+export function EnquiryForm({ defaultService, heading = "Request a quote", intro, formId }: Props) {
   const uid = useId();
   const [values, setValues] = useState<Values>({ ...initial, service: defaultService ?? "" });
   const [errors, setErrors] = useState<FieldErrors>({});
@@ -105,12 +105,12 @@ export function EnquiryForm({ defaultService, heading = "Start your enquiry", in
       setStatus("error");
       setMessage(
         data.message ||
-          `Sorry, something went wrong and your enquiry was not sent. Please call us at ${site.phoneDisplay}.`,
+          `Sorry, something went wrong and your request was not sent. Please call us at ${site.phoneDisplay}.`,
       );
     } catch {
       setStatus("error");
       setMessage(
-        `We couldn't reach our server, so your enquiry was not sent. Please check your connection or call us at ${site.phoneDisplay}.`,
+        `We couldn't reach our server, so your request was not sent. Please check your connection or call us at ${site.phoneDisplay}.`,
       );
     }
   }
@@ -123,8 +123,8 @@ export function EnquiryForm({ defaultService, heading = "Start your enquiry", in
         role="status"
         className="rounded-2xl border border-teal-700/20 bg-teal-100/60 p-8 outline-none"
       >
-        <p className="eyebrow">Enquiry received</p>
-        <h3 className="mt-3 text-3xl">Thank you — your enquiry is with our team.</h3>
+        <p className="eyebrow">Request received</p>
+        <h3 className="mt-3 text-3xl">Thank you — your request is with our team.</h3>
         <p className="mt-4 leading-relaxed text-muted">
           A Karaflys travel advisor will contact you using the details you provided. If your trip is soon or you&apos;d
           rather talk it through now, call us.
@@ -244,7 +244,7 @@ export function EnquiryForm({ defaultService, heading = "Start your enquiry", in
             form.
           </p>
           <button type="submit" className="btn-primary min-w-48 py-3.5" disabled={status === "submitting"}>
-            {status === "submitting" ? "Sending…" : "Send enquiry"}
+            {status === "submitting" ? "Sending…" : "Send request"}
           </button>
         </div>
 

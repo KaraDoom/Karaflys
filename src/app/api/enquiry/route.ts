@@ -29,7 +29,7 @@ export async function POST(req: NextRequest) {
     return NextResponse.json(
       {
         ok: false,
-        message: `Too many enquiries from this connection. Please wait a few minutes or call us at ${site.phoneDisplay}.`,
+        message: `Too many requests from this connection. Please wait a few minutes or call us at ${site.phoneDisplay}.`,
       },
       { status: 429 },
     );
@@ -65,7 +65,7 @@ export async function POST(req: NextRequest) {
     return NextResponse.json(
       {
         ok: false,
-        message: `Sorry, we couldn't send your enquiry just now. Please call us at ${site.phoneDisplay} or email ${site.email}.`,
+        message: `Sorry, we couldn't send your request just now. Please call us at ${site.phoneDisplay} or email ${site.email}.`,
       },
       { status: delivery.configured ? 502 : 503 },
     );

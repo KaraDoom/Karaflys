@@ -63,7 +63,7 @@ export default function PackagesPage() {
         }}
         faqs={faqs}
         form={{
-          heading: "Vacation package enquiry",
+          heading: "Vacation package request",
           intro: "Share your destination ideas and dates, and we'll get back to you with a plan.",
         }}
       />

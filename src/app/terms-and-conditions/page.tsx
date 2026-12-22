@@ -10,7 +10,7 @@ export const metadata = pageMetadata({
 
 export default function TermsPage() {
   return (
-    <LegalPage title="Terms and Conditions" updated="December 18, 2026">
+    <LegalPage title="Terms and Conditions" updated="December 21, 2026">
       <p>
         These terms apply to your use of this website and to travel arrangements made through {site.name}. Please read
         them alongside the terms of the travel suppliers involved in your booking.
@@ -35,6 +35,14 @@ export default function TermsPage() {
         Each booking is subject to the supplier&apos;s own terms, including deposit, payment, change and cancellation
         rules, and any fees we charge. We will tell you the applicable conditions before you confirm a booking. Please
         review your confirmation carefully and tell us promptly about any errors.
+      </p>
+
+      <h2>Help with existing tickets</h2>
+      <p>
+        We can help with changes, cancellations and name corrections, including on some tickets bought elsewhere.
+        Whether a change, refund or credit is possible is decided by the airline and the rules of your ticket, and we
+        cannot guarantee it. Airline fees and fare differences may apply. If we charge a service fee, we will tell you
+        the amount before you agree. You can also contact your airline or original seller directly.
       </p>
 
       <h2>Travel documents and requirements</h2>
