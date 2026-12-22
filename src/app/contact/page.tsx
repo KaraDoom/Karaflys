@@ -1,5 +1,6 @@
 import { EnquiryForm } from "@/components/EnquiryForm";
-import { EnquirySection } from "@/components/Sections";
+import { EnquirySection, PageHero } from "@/components/Sections";
+import { images } from "@/lib/images";
 import { pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 
@@ -12,15 +13,13 @@ export const metadata = pageMetadata({
 export default function ContactPage() {
   return (
     <>
-      <section className="border-b border-teal-900/10 bg-cream-50">
-        <div className="container-page py-16 sm:py-24">
-          <p className="eyebrow">Contact</p>
-          <h1 className="mt-4 max-w-3xl text-5xl leading-[1.05] sm:text-6xl">Let&apos;s plan your next trip</h1>
-          <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">
-            Call us for the quickest answer, or send your trip details below and a travel advisor will get back to you.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        eyebrow="Contact"
+        title="Let's plan your next trip"
+        lead="Call us for the quickest answer, or send your trip details below and a travel advisor will get back to you."
+        image={images.contactHero}
+        callLocation="hero_contact"
+      />
 
       <EnquirySection
         aside={

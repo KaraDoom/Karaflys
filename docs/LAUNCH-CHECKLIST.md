@@ -11,8 +11,10 @@
       `docs/supabase.sql`, and set `SUPABASE_URL` and
       `SUPABASE_SERVICE_ROLE_KEY` in Netlify. This keeps a record even if an
       email is missed, and stores click IDs for offline conversion uploads.
-- [ ] **Photography**: add licensed photos to `public/images` and set them in
-      `src/lib/images.ts`.
+- [x] **Photography**: every slot has an Unsplash photo (sources in
+      `public/images/README.md`). Swap in your own when you have them.
+- [ ] **Phone hours**: schedule ads and call assets only for hours when someone
+      answers, and add the hours to the landing pages.
 - [ ] **Custom domain**: connect `karaflys.com` in Netlify after reviewing
       existing DNS records (keep MX/email records intact).
 - [ ] **Analytics**: create the GTM container, set `NEXT_PUBLIC_GTM_ID`,
@@ -27,6 +29,21 @@
 - [ ] **Service claims**: confirm every statement on the site is accurate for
       how you operate (for example, that calls are answered by people, and
       when). Add your phone hours if they're limited.
+
+## Phone-call campaigns
+
+Google no longer allows new call-only ads, and existing ones stop showing in
+February 2027. Use a Search campaign with **responsive search ads + a call
+asset**, and one ad group per landing page:
+
+| Ad group | Final URL |
+|---|---|
+| Cruises | `https://karaflys.com/lp/cruises` |
+| International flights | `https://karaflys.com/lp/international-flights` |
+| Vacation packages | `https://karaflys.com/lp/vacation-packages` |
+
+Use the same phone number in the call asset as on the page, and turn on call
+reporting. Guide: https://support.google.com/google-ads/answer/16619010
 
 ## Google Ads policy notes for travel
 

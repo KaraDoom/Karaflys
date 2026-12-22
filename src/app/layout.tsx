@@ -5,6 +5,7 @@ import { AttributionCapture } from "@/components/AttributionCapture";
 import { ConsentBanner } from "@/components/Consent";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { HideOnLanding } from "@/components/HideOnLanding";
 import { StickyCallBar } from "@/components/StickyCallBar";
 import { site } from "@/lib/site";
 import "./globals.css";
@@ -38,6 +39,12 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary_large_image" },
   formatDetection: { telephone: false },
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "16x16 32x32 48x48" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
+  },
 };
 
 export const viewport: Viewport = {
@@ -83,10 +90,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           Skip to content
         </a>
         <AttributionCapture />
-        <Header />
+        <HideOnLanding>
+          <Header />
+        </HideOnLanding>
         <main id="main">{children}</main>
-        <Footer />
-        <StickyCallBar />
+        <HideOnLanding>
+          <Footer />
+          <StickyCallBar />
+        </HideOnLanding>
         <ConsentBanner />
       </body>
     </html>

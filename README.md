@@ -18,6 +18,7 @@ Hosted on Netlify (free plan; commercial use allowed). Also runs on Vercel Pro o
 | `/vacation-packages` | Vacation Packages |
 | `/about` | About Karaflys |
 | `/contact` | Contact |
+| `/lp/cruises`, `/lp/international-flights`, `/lp/vacation-packages` | Call-focused Google Ads landing pages (not indexed, not in the sitemap). Edit in `src/lib/landing.ts`. |
 | `/privacy-policy` | Privacy Policy |
 | `/terms-and-conditions` | Terms and Conditions |
 
@@ -83,7 +84,7 @@ docs/
   CONVERSION-TRACKING.md
   LAUNCH-CHECKLIST.md
   supabase.sql
-public/images/         licensed destination photos go here
+public/images/         your own photos go here; current photo sources are listed in its README
 ```
 
 ## Content rules

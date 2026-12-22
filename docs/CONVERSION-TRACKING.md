@@ -17,7 +17,8 @@ Only the GTM container ID is set, through `NEXT_PUBLIC_GTM_ID`.
 | Value | Where |
 |---|---|
 | `header` | Header phone number / mobile "Call now" |
-| `hero_home`, `hero_cruises`, `hero_flights`, `hero_packages`, `hero_about` | Hero call buttons |
+| `hero_home`, `hero_cruises`, `hero_flights`, `hero_packages`, `hero_about`, `hero_contact` | Hero call buttons |
+| `lp_<page>_header`, `_hero`, `_closing`, `_sticky` | Ad landing pages, e.g. `lp_cruises_hero` |
 | `sticky_mobile` | Fixed mobile call bar |
 | `service_cruises`, `service_flights`, `service_packages` | Call band on each service page |
 | `band_home`, `band_about` | Call bands on home and about |

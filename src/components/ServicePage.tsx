@@ -32,7 +32,7 @@ export function ServicePage(p: ServicePageProps) {
             </p>
           ))}
         </div>
-        <Photo image={p.intro.image} tone="gold" className="relative aspect-[5/4] rounded-3xl" sizes="(min-width: 1024px) 50vw, 100vw" />
+        <Photo image={p.intro.image} className="relative aspect-[5/4] rounded-3xl" sizes="(min-width: 1024px) 50vw, 100vw" />
       </section>
 
       <section className="bg-cream-100 py-20 lg:py-28">
